@@ -1,7 +1,10 @@
-# The Midnight Scroll — Interactive HMM Application
+# SomniTrace – Interactive HMM Application
 
-This is a Streamlit application for applying the trained two-state Gaussian HMM
-from `project(1).ipynb` to one uploaded participant CSV at a time.
+SomniTrace is an interactive application for analysing hidden sleep–wake patterns using a custom two-state Gaussian Hidden Markov Model (HMM).
+
+Developed using the REST dataset of elite female football athletes, the application applies the trained HMM to actigraphy data to infer sleep and wake states from movement measurements.
+
+Built using Python and Streamlit.
 
 ## Run locally
 
