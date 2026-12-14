@@ -228,9 +228,9 @@ if uploaded is not None:
         st.download_button(
             "Download predictions as CSV",
             data=csv_bytes,
-            file_name="midnight_scroll_predictions.csv",
+            file_name="somnitrace_predictions.csv",
             mime="text/csv"
-        )
+       )
 
         st.caption(
             "Confidence is the model posterior probability of the Viterbi-assigned state. "
