@@ -33,10 +33,10 @@ with st.expander("About this model"):
         "is labelled sleep and the higher-emission-mean state wake."
     )
     st.caption(
-        "Predictions are model-based estimates, not clinically verified sleep measurements. "
-        "Existing classifier labels are not used to generate predictions."
+        "CK annotations are used only to identify nonwear observations. "
+        "Existing sleep/wake labels are not used to generate predictions. "
+        "Predictions are model-based estimates, not clinically verified measurements."
     )
-
 uploaded = st.file_uploader("Upload participant CSV", type=["csv"])
 
 def log_emission(x):
