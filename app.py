@@ -17,10 +17,10 @@ SLEEP_STATE = int(np.argmin(MEANS))
 WAKE_STATE = int(np.argmax(MEANS))
 STATE_NAMES = {SLEEP_STATE: "sleep", WAKE_STATE: "wake"}
 
-st.set_page_config(page_title="The Midnight Scroll", page_icon="🌙", layout="wide")
+st.set_page_config(page_title="SomniTrace", page_icon="🌙", layout="wide")
 
-st.title("🌙 The Midnight Scroll")
-st.subheader("Interactive Sleep–Wake Prediction")
+st.title("🌙 SomniTrace")
+st.subheader("Uncovering Hidden Sleep–Wake Patterns")
 st.write(
     "Upload one participant's actigraphy CSV to apply the trained "
     "two-state Gaussian Hidden Markov Model."
